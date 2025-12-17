@@ -1,4 +1,4 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense } from 'react';
 import { Box } from '@mui/material';
 import Sidebar from '../components/Sidebar';
 import Topbar from '../components/Topbar';

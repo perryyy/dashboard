@@ -74,4 +74,4 @@ npm run build
 - **UI 組件** - mui
 - **圖表庫** - react-chartjs-2
 - **狀態管理** - Zustand
-- **國際化** - vue-i18n
+- **國際化** - i18next

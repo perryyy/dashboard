@@ -1,5 +1,5 @@
 import { Card, CardContent, Box, Typography } from '@mui/material';
-import React, { type ReactNode } from 'react';
+import { type ReactNode } from 'react';
 
 interface StatCardProps {
   title: string;

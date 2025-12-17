@@ -61,8 +61,6 @@ const Topbar = () => {
     handleMenuClose();
   };
 
-  const currentLang = i18n.language === 'zh-TW' ? '繁體中文' : 'English';
-
   const { open } = useSidebar();
   const SIDEBAR_WIDTH = open ? 240 : 64;
 
